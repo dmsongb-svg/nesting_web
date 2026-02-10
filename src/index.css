@@ -1,0 +1,48 @@
+:root {
+  --primary: #6C63FF;
+  --secondary: #FF6B9D;
+  --accent: #00D2FF;
+  --yellow: #FFD93D;
+  --green: #6BCB77;
+  --orange: #FF8C42;
+  --bg: #F0F4FF;
+  --card-bg: #FFFFFF;
+  --text: #2D3436;
+  --text-light: #636E72;
+  --radius: 16px;
+  --shadow: 0 4px 20px rgba(108, 99, 255, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Jua', sans-serif;
+}
+
+button {
+  font-family: 'Jua', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
